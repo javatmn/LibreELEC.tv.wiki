@@ -1,1 +1,5 @@
-Welcome to the LibreELEC.tv wiki!
+# Welcome to the LibreELEC.tv wiki!
+
+## TODO
+* disable LE auto-update/upgrade
+
